@@ -56,3 +56,5 @@ class Pokemon(db.Model):
   types: Mapped[List['Type']] = relationship(back_populates='pokemons', secondary=pokedex)
   def __repr__(self):
     return f'<Pokemon: {self.name}>'
+  
+  

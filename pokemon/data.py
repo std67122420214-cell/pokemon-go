@@ -7,3 +7,4 @@ pokemon_types =[
 
 from pokemon.models import Type
 types = [Type(name=type) for type in pokemon_types]
+

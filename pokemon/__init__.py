@@ -16,3 +16,4 @@ def create_app():
     app.register_blueprint(core_db, uri_prefix='/')
 
     return app
+

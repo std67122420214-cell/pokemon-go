@@ -19,3 +19,4 @@ def index():
         title='Home Page',
         pokemons=pokemons
     )
+
