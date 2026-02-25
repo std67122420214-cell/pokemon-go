@@ -1,8 +1,9 @@
-pokemon_types =[
-  'Weter','Fier', 'Grass', 'Flying', 'Rock',
+
+pokemon_types = [
+  'Water', 'Fire', 'Grass', 'Flying', 'Rock',
   'Ground', 'Steel', 'Electric', 'Fairy', 'Ghost',
-  'Dark','Dragon', 'Ice', 'Bug', 'Fighting', 'Poison',
-  'Psychic', 'Nolmal'
+  'Dark', 'Dragon', 'Ice', 'Bug', 'Fighting', 'Poison',
+  'Psychic', 'Normal'
 ]
 
 from pokemon.models import Type
